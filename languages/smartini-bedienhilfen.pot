@@ -1,0 +1,319 @@
+# Copyright (C) 2026 SMARTini
+# This file is distributed under the same license as the SMARTini Bedienhilfen plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMARTini Bedienhilfen 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smartini-bedienhilfen\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T18:31:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smartini-bedienhilfen\n"
+
+#. Plugin Name of the plugin
+#: smartini-bedienhilfen.php
+#: includes/settings.php:12
+msgid "SMARTini Bedienhilfen"
+msgstr ""
+
+#. Description of the plugin
+#: smartini-bedienhilfen.php
+msgid "Ein Symbol öffnet ein Popup mit Bedienhilfen für Besucher: Textgröße, Zeilenhöhe, Kontrast, Graustufen, Lesemaske und mehr. Ohne Cookies, ohne fremde Server, ohne Abhängigkeiten."
+msgstr ""
+
+#. Author of the plugin
+#: smartini-bedienhilfen.php
+msgid "SMARTini"
+msgstr ""
+
+#: includes/frontend.php:62
+msgid "Text"
+msgstr ""
+
+#: includes/frontend.php:63
+msgid "Darstellung"
+msgstr ""
+
+#: includes/frontend.php:64
+msgid "Orientierung"
+msgstr ""
+
+#: includes/frontend.php:65
+msgid "Alle Einstellungen zurücksetzen"
+msgstr ""
+
+#: includes/frontend.php:66
+msgid "Alle Einstellungen wurden zurückgesetzt."
+msgstr ""
+
+#: includes/frontend.php:67
+msgid "Schließen"
+msgstr ""
+
+#: includes/frontend.php:68
+msgid "Zurück zur Übersicht"
+msgstr ""
+
+#: includes/frontend.php:69
+msgid "eingeschaltet"
+msgstr ""
+
+#: includes/frontend.php:70
+msgid "ausgeschaltet"
+msgstr ""
+
+#: includes/frontend.php:71
+msgid "Aus"
+msgstr ""
+
+#. translators: 1: current level, 2: number of levels
+#: includes/frontend.php:73
+#, php-format
+msgid "Stufe %1$s von %2$s"
+msgstr ""
+
+#: includes/frontend.php:74
+msgid "Bedienhilfen sind aktiv"
+msgstr ""
+
+#: includes/frontend.php:75
+msgid "Linksbündig"
+msgstr ""
+
+#: includes/frontend.php:76
+msgid "Rechtsbündig"
+msgstr ""
+
+#: includes/frontend.php:77
+msgid "Dunkel"
+msgstr ""
+
+#: includes/frontend.php:78
+msgid "Hell"
+msgstr ""
+
+#: includes/frontend.php:79
+msgid "Hoch"
+msgstr ""
+
+#. translators: %s: heading level 1 to 6
+#: includes/frontend.php:81
+#, php-format
+msgid "Überschrift Ebene %s"
+msgstr ""
+
+#: includes/frontend.php:82
+msgid "Auf dieser Seite wurden keine Überschriften gefunden."
+msgstr ""
+
+#: includes/frontend.php:83
+msgid "Eine Überschrift auswählen, um dorthin zu springen."
+msgstr ""
+
+#: includes/settings.php:13
+#: smartini-bedienhilfen.php:74
+msgid "Bedienhilfen"
+msgstr ""
+
+#: includes/settings.php:21
+msgid "Einstellungen"
+msgstr ""
+
+#: includes/settings.php:33
+msgid "Symbol"
+msgstr ""
+
+#: includes/settings.php:34
+msgid "Farbe des Symbols"
+msgstr ""
+
+#: includes/settings.php:35
+msgid "Größe des Symbols"
+msgstr ""
+
+#: includes/settings.php:36
+msgid "Position des Symbols"
+msgstr ""
+
+#: includes/settings.php:37
+msgid "Mobil"
+msgstr ""
+
+#: includes/settings.php:39
+msgid "Popup"
+msgstr ""
+
+#: includes/settings.php:40
+msgid "Akzentfarbe"
+msgstr ""
+
+#: includes/settings.php:41
+msgid "Bezeichnung"
+msgstr ""
+
+#: includes/settings.php:42
+#: includes/settings.php:161
+msgid "Funktionen"
+msgstr ""
+
+#: includes/settings.php:44
+msgid "Einstellungen der Besucher"
+msgstr ""
+
+#: includes/settings.php:45
+#: includes/settings.php:174
+msgid "Einstellungen merken"
+msgstr ""
+
+#: includes/settings.php:97
+msgid "Fläche des runden Symbols. Die Figur darin ist weiß."
+msgstr ""
+
+#: includes/settings.php:98
+msgid "Kopfzeile des Popups und Markierung aktiver Funktionen. Die Schrift darauf ist weiß."
+msgstr ""
+
+#. translators: %s: required contrast ratio, e.g. 4,5:1
+#: includes/settings.php:105
+#, php-format
+msgid "Der Kontrast zu Weiß reicht nicht. Nötig ist mindestens %s. Bitte eine dunklere Farbe wählen."
+msgstr ""
+
+#. translators: %s: current contrast ratio
+#: includes/settings.php:110
+#: includes/settings.php:202
+#, php-format
+msgid "Aktuell: %s"
+msgstr ""
+
+#: includes/settings.php:121
+msgid "Durchmesser, 32 bis 96 px. Standard: 48 px."
+msgstr ""
+
+#: includes/settings.php:133
+msgid "Abstand zum seitlichen Rand:"
+msgstr ""
+
+#: includes/settings.php:137
+msgid "Abstand zum oberen bzw. unteren Rand:"
+msgstr ""
+
+#: includes/settings.php:139
+msgid "Mit den Abständen weicht das Symbol anderen fest positionierten Elementen aus, zum Beispiel einem „Nach oben“-Button oder einem Chat. Bei „Seitenmitte“ verschiebt der zweite Wert das Symbol aus der Mitte: positiv nach unten, negativ nach oben."
+msgstr ""
+
+#: includes/settings.php:146
+msgid "Auf schmalen Bildschirmen ausblenden (bis 767 px)"
+msgstr ""
+
+#: includes/settings.php:148
+msgid "Dort stehen die Bedienhilfen dann nicht zur Verfügung, und gemerkte Einstellungen wirken nicht."
+msgstr ""
+
+#: includes/settings.php:156
+msgid "Überschrift im Popup und Name des Symbols für Screenreader."
+msgstr ""
+
+#: includes/settings.php:169
+msgid "Eine Funktion abschalten, wenn sie auf dieser Website nicht sauber wirkt. Sind alle abgeschaltet, erscheint das Symbol nicht."
+msgstr ""
+
+#: includes/settings.php:182
+msgid "„Aus“: Die Auswahl geht bei jedem Seitenwechsel verloren. „Nur für die Sitzung“: Sie bleibt, bis der Tab geschlossen wird. „Dauerhaft“: Sie bleibt, bis der Besucher sie zurücksetzt. Es wird kein Cookie gesetzt, und gespeichert wird erst, wenn ein Besucher eine Funktion einschaltet."
+msgstr ""
+
+#: includes/settings.php:183
+msgid "Rechtlicher Hinweis: Auch sessionStorage und localStorage sind Speicherungen im Endgerät des Besuchers nach § 25 TDDDG. Bitte mit dem Datenschutzbeauftragten klären, ob die Speicherung als unbedingt erforderlich gilt, und sie in der Datenschutzerklärung nennen (Zweck, Speicherort, Dauer). Mit „Aus“ wird nichts gespeichert."
+msgstr ""
+
+#: includes/settings.php:189
+msgid "Das Symbol öffnet für Besucher ein Popup mit Bedienhilfen. Es erscheint nicht im Bricks-Builder, im Customizer und in Vorschauen."
+msgstr ""
+
+#: smartini-bedienhilfen.php:31
+msgid "Größerer Text"
+msgstr ""
+
+#: smartini-bedienhilfen.php:32
+msgid "Zeilenhöhe"
+msgstr ""
+
+#: smartini-bedienhilfen.php:33
+msgid "Textausrichtung"
+msgstr ""
+
+#: smartini-bedienhilfen.php:34
+msgid "Lesbare Schrift"
+msgstr ""
+
+#: smartini-bedienhilfen.php:35
+msgid "Kontrast"
+msgstr ""
+
+#: smartini-bedienhilfen.php:36
+msgid "Graustufen"
+msgstr ""
+
+#: smartini-bedienhilfen.php:37
+msgid "Bilder ausblenden"
+msgstr ""
+
+#: smartini-bedienhilfen.php:38
+msgid "Animationen anhalten"
+msgstr ""
+
+#: smartini-bedienhilfen.php:39
+msgid "Links hervorheben"
+msgstr ""
+
+#: smartini-bedienhilfen.php:40
+msgid "Lesemaske"
+msgstr ""
+
+#: smartini-bedienhilfen.php:41
+msgid "Umrissfokus"
+msgstr ""
+
+#: smartini-bedienhilfen.php:42
+msgid "Seitenstruktur"
+msgstr ""
+
+#: smartini-bedienhilfen.php:48
+msgid "Unten rechts"
+msgstr ""
+
+#: smartini-bedienhilfen.php:49
+msgid "Unten links"
+msgstr ""
+
+#: smartini-bedienhilfen.php:50
+msgid "Seitenmitte rechts"
+msgstr ""
+
+#: smartini-bedienhilfen.php:51
+msgid "Seitenmitte links"
+msgstr ""
+
+#: smartini-bedienhilfen.php:52
+msgid "Oben rechts"
+msgstr ""
+
+#: smartini-bedienhilfen.php:53
+msgid "Oben links"
+msgstr ""
+
+#: smartini-bedienhilfen.php:59
+msgid "Aus (nur aktueller Seitenaufruf)"
+msgstr ""
+
+#: smartini-bedienhilfen.php:60
+msgid "Nur für die Sitzung (sessionStorage)"
+msgstr ""
+
+#: smartini-bedienhilfen.php:61
+msgid "Dauerhaft (localStorage)"
+msgstr ""

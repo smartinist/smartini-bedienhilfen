@@ -1,0 +1,104 @@
+/*
+ * SMARTini Bedienhilfen – rules for the page.
+ * Every rule depends on a data-smrt-bh-* attribute on <html>; without one, nothing applies.
+ * The WordPress admin bar and the widget itself are excluded everywhere.
+ * No rule sets filter, transform or contain on page elements, so position: fixed and sticky keep working.
+ */
+
+/* Größerer Text: long words break instead of leaving their box. */
+html[data-smrt-bh-text] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host) { overflow-wrap: break-word !important; }
+
+/* Lesbare Schrift. Icon fonts keep their family. */
+html[data-smrt-bh-font] body,
+html[data-smrt-bh-font] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host):not(i):not([class*="icon"]):not([class*="fa-"]):not(.dashicons) {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* Textausrichtung */
+html[data-smrt-bh-align="left"] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host) { text-align: left !important; }
+html[data-smrt-bh-align="right"] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host) { text-align: right !important; }
+
+/* Kontrast: forced colours instead of a filter. Empty elements (decorative layers, stretched links) keep their background. */
+html[data-smrt-bh-contrast="dark"] { --smrt-bh-bg: #18181b; --smrt-bh-fg: #fafafa; --smrt-bh-link: #fde047; }
+html[data-smrt-bh-contrast="light"] { --smrt-bh-bg: #ffffff; --smrt-bh-fg: #000000; --smrt-bh-link: #0000c2; }
+html[data-smrt-bh-contrast="high"] { --smrt-bh-bg: #000000; --smrt-bh-fg: #ffffff; --smrt-bh-link: #ffff00; }
+
+html[data-smrt-bh-contrast],
+html[data-smrt-bh-contrast] body,
+html[data-smrt-bh-contrast] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host):not(:empty):not(svg):not(svg *):not(picture):not(video):not(canvas):not(iframe),
+html[data-smrt-bh-contrast] body :is(input, select, textarea, button):not(#wpadminbar *) {
+  color: var(--smrt-bh-fg) !important;
+  background-color: var(--smrt-bh-bg) !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+html[data-smrt-bh-contrast] body :is(input, select, textarea, button):not(#wpadminbar *) {
+  border-color: var(--smrt-bh-fg) !important;
+}
+/* Icons drawn with currentColor follow the text colour. Fixed fill colours inside an SVG stay as they are. */
+html[data-smrt-bh-contrast] body svg:not(#wpadminbar *) { color: var(--smrt-bh-fg) !important; }
+html[data-smrt-bh-contrast] body a[href]:not(#wpadminbar *) svg { color: var(--smrt-bh-link) !important; }
+html[data-smrt-bh-contrast] body ::placeholder { color: var(--smrt-bh-fg) !important; opacity: 0.8 !important; }
+html[data-smrt-bh-contrast] body a[href]:not(#wpadminbar *),
+html[data-smrt-bh-contrast] body a[href]:not(#wpadminbar *) *:not(:empty):not(svg):not(svg *) {
+  color: var(--smrt-bh-link) !important;
+}
+html[data-smrt-bh-contrast="high"] body a[href]:not(#wpadminbar *) { text-decoration: underline !important; }
+/* Dark logos with transparency would vanish on the dark background. */
+html:is([data-smrt-bh-contrast="dark"], [data-smrt-bh-contrast="high"]) body a[href]:not(#wpadminbar *) img { background-color: #ffffff !important; }
+
+/* Graustufen, only as fallback and before the script runs. On the root element a filter
+   does not become the containing block of fixed elements. */
+html[data-smrt-bh-gray="root"] { filter: grayscale(1) !important; }
+
+/* Bilder ausblenden: the space stays, nothing moves. */
+html[data-smrt-bh-images] body :is(img, picture, video, image):not(#wpadminbar *) { visibility: hidden !important; }
+
+/* Animationen anhalten: animations jump to their end state instead of being removed,
+   so content that fades in still appears. */
+html[data-smrt-bh-motion],
+html[data-smrt-bh-motion] body { scroll-behavior: auto !important; }
+html[data-smrt-bh-motion] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host),
+html[data-smrt-bh-motion] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host)::before,
+html[data-smrt-bh-motion] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host)::after {
+  animation-duration: 0.001s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001s !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* Links hervorheben: outline, underline and colours. No padding, no border: the layout stays.
+   :not(#_) only raises the specificity above the contrast rules, so both functions combine. */
+html[data-smrt-bh-links] body a[href]:not(#wpadminbar *):not(#_):not(#_) {
+  color: #000000 !important;
+  background-color: #ffff00 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 2px !important;
+  outline: 2px solid #000000 !important;
+  outline-offset: 1px !important;
+}
+html[data-smrt-bh-links] body a[href]:not(#wpadminbar *):not(#_):not(#_) *:not(:empty):not(svg):not(svg *) {
+  color: #000000 !important;
+  background-color: #ffff00 !important;
+}
+
+/* Umrissfokus: two tones, visible on light and dark backgrounds. */
+html[data-smrt-bh-focus] body *:not(#wpadminbar):not(#wpadminbar *):not(.smrt-bh-host):not(#_):focus {
+  outline: 3px solid #0b57d0 !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 3px #ffffff, 0 0 0 8px #ffffff !important;
+}
+
+/* Seitenstruktur: the heading that was jumped to. */
+[data-smrt-bh-target] {
+  outline: 3px solid #0b57d0 !important;
+  outline-offset: 4px !important;
+}
+
+/* While text sizes are measured, transitions must not report in-between values. */
+html[data-smrt-bh-measuring] body *,
+html[data-smrt-bh-measuring] body *::before,
+html[data-smrt-bh-measuring] body *::after { transition: none !important; }
