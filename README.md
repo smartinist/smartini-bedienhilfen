@@ -33,12 +33,26 @@ Einstellungen → Bedienhilfen: Farbe, Größe und Position des Symbols (sechs P
 
 Beim Löschen des Plugins entfernt `uninstall.php` die Option `smrt_bh_settings`. Mehr speichert das Plugin nicht.
 
+## Updates
+
+Updates kommen über den WordPress-eigenen Updater aus den öffentlichen GitHub-Releases dieses Repositorys (wie bei smrt-shield). Automatische Updates sind nicht erzwungen; jede Website kann sie in der Plugin-Liste einschalten.
+
+Neue Version veröffentlichen:
+
+1. Versionsnummer an zwei Stellen in `smartini-bedienhilfen.php` erhöhen (Kopf und `SMRT_BH_VERSION`), committen, pushen.
+2. `bin/build-zip.sh` ausführen. Es prüft, dass beide Nummern gleich sind, und erzeugt `dist/smartini-bedienhilfen.zip`.
+3. Auf GitHub ein Release mit dem Tag `v<Version>` anlegen und genau dieses ZIP anhängen. Der Text des Release erscheint als Änderungsprotokoll im Backend.
+
+Ohne angehängtes `smartini-bedienhilfen.zip` zählt ein Release nicht. Websites sehen eine neue Version nach spätestens sechs Stunden.
+
 ## Aufbau
 
 ```
 smartini-bedienhilfen.php   Konstanten, Standardwerte, Funktionsliste
 includes/frontend.php       wo das Widget lädt, Konfiguration für das Script
 includes/settings.php       Einstellungsseite (Settings API)
+includes/updater.php        Updates aus den GitHub-Releases
+bin/build-zip.sh            baut das Release-ZIP (nicht im ZIP enthalten)
 assets/widget.js            Symbol, Popup, Wirkung auf die Seite
 assets/widget.css           Styles im Shadow DOM
 assets/page.css             Regeln für die Seite, inline ausgegeben

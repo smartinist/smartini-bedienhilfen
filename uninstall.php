@@ -1,7 +1,8 @@
 <?php
 /**
  * Removes every option of SMARTini Bedienhilfen when the plugin is deleted.
- * The plugin stores nothing else: no tables, no post meta, no transients, no cron.
+ * Besides the option there is only the cached release information of the updater.
+ * Nothing else is stored: no tables, no post meta, no cron.
  */
 
 if (!defined('WP_UNINSTALL_PLUGIN')) { exit; }
@@ -15,3 +16,4 @@ if (is_multisite()) {
 } else {
     delete_option('smrt_bh_settings');
 }
+delete_site_transient('smrt_bh_github_release');
