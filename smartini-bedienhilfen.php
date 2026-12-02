@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       SMARTini Bedienhilfen
  * Description:       Ein Symbol öffnet ein Popup mit Bedienhilfen für Besucher: Textgröße, Zeilenhöhe, Kontrast, Graustufen, Lesemaske und mehr. Ohne Cookies, ohne fremde Server, ohne Abhängigkeiten.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.5
  * Requires PHP:      8.2
  * Author:            SMARTini
@@ -13,7 +13,7 @@
 
 if (!defined('ABSPATH')) { exit; }
 
-define('SMRT_BH_VERSION', '1.1.0');
+define('SMRT_BH_VERSION', '1.1.1');
 define('SMRT_BH_FILE', __FILE__);
 define('SMRT_BH_DIR', plugin_dir_path(__FILE__));
 define('SMRT_BH_URL', plugin_dir_url(__FILE__));
